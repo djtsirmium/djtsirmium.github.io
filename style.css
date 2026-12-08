@@ -161,6 +161,7 @@ main {
   box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
   display: flex;
   flex-direction: column;
+  width: 100%;
 }
 
 .card-img {
@@ -190,6 +191,23 @@ main {
   font-size: 0.9rem;
 }
 
+/* Klikabilna kartica psa */
+.card-link {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+}
+
+.card-link .card {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card-link:hover .card {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
+}
+
+/* Oznake statusa za legla */
 .badge {
   display: inline-block;
   padding: 4px 10px;
@@ -234,6 +252,9 @@ footer {
   padding: 28px 20px;
   margin-top: 50px;
   background-color: #1e3326;
+  color: #cbd6ce;
+  font-size: 0.9rem;
+}
   color: #cbd6ce;
   font-size: 0.9rem;
 }
