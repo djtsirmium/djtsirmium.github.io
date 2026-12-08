@@ -264,6 +264,42 @@ footer {
   max-height: 420px;
   object-fit: contain;
 }
+/* Profil pojedinačnog psa: slika levo, podaci i opis desno */
+.dog-profile {
+  display: flex;
+  align-items: flex-start;
+  gap: 28px;
+}
+
+.dog-profile-photo {
+  flex: 0 0 380px;
+  max-width: 100%;
+}
+
+.dog-profile-photo img {
+  width: 100% !important;
+  height: auto !important;
+  max-height: 460px !important;
+  object-fit: contain !important;
+  border-radius: 10px;
+  display: block;
+}
+
+.dog-profile-info {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (max-width: 768px) {
+  .dog-profile {
+    flex-direction: column;
+  }
+
+  .dog-profile-photo {
+    flex: none;
+    width: 100%;
+  }
+}
   color: #cbd6ce;
   font-size: 0.9rem;
 }
