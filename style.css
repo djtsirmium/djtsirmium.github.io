@@ -75,7 +75,6 @@ nav a.active {
 }
 
 /* Glavni kontejner */
-/* Glavni kontejner */
 main {
   max-width: 1100px;
   width: 100%;
@@ -96,6 +95,20 @@ main {
 .hero h1 {
   font-size: 2.1rem;
   margin-bottom: 12px;
+}
+
+.hero-title-with-icon {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.hero-icon {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  border-radius: 8px;
+  flex-shrink: 0;
 }
 
 .hero p {
@@ -158,9 +171,20 @@ main {
   gap: 16px;
 }
 
+/* Mreža od 3 kartice (za početnu stranu) */
+.grid-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
 @media (max-width: 900px) {
   .grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .grid-3 {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -271,6 +295,7 @@ footer {
   color: #cbd6ce;
   font-size: 0.9rem;
 }
+
 /* Glavna slika na pojedinačnoj stranici psa - čuva prirodne proporcije */
 .card > img {
   align-self: flex-start;
@@ -280,6 +305,7 @@ footer {
   max-height: 420px;
   object-fit: contain;
 }
+
 /* Profil pojedinačnog psa: slika levo, podaci i opis desno */
 .dog-profile {
   display: flex;
@@ -305,11 +331,23 @@ footer {
   flex: 1;
   min-width: 0;
 }
-/* Široke kartice za sekciju Legla (preko cele širine stranice) */
+
+@media (max-width: 768px) {
+  .dog-profile {
+    flex-direction: column;
+  }
+
+  .dog-profile-photo {
+    flex: none;
+    width: 100%;
+  }
+}
+
+/* Široke kartice za sekciju Legla (umerena slika levo, tekst desno) */
 .litter-list {
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 22px;
 }
 
 .litter-card {
@@ -323,19 +361,20 @@ footer {
 }
 
 .litter-photo {
-  flex: 0 0 42%;
-  max-width: 460px;
+  flex: 0 0 300px;
+  max-width: 300px;
   background-color: #eef1ee;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 14px;
+  padding: 12px;
 }
 
 .litter-photo img {
-  width: 100% !important;
+  width: auto !important;
   height: auto !important;
-  max-height: 340px !important;
+  max-width: 100% !important;
+  max-height: 220px !important;
   object-fit: contain !important;
   border-radius: 8px;
   display: block;
@@ -343,22 +382,22 @@ footer {
 
 .litter-info {
   flex: 1;
-  padding: 24px 28px;
+  padding: 20px 24px;
   display: flex;
   flex-direction: column;
   justify-content: center;
 }
 
 .litter-info h3 {
-  font-size: 1.35rem;
+  font-size: 1.25rem;
   color: #1e3326;
-  margin-bottom: 10px;
+  margin-bottom: 8px;
 }
 
 .litter-info p {
-  margin-bottom: 8px;
+  margin-bottom: 7px;
   color: #3a423b;
-  font-size: 1rem;
+  font-size: 0.96rem;
 }
 
 @media (max-width: 768px) {
@@ -372,18 +411,7 @@ footer {
   }
 
   .litter-info {
-    padding: 20px;
-  }
-}
-
-@media (max-width: 768px) {
-  .dog-profile {
-    flex-direction: column;
-  }
-
-  .dog-profile-photo {
-    flex: none;
-    width: 100%;
+    padding: 18px;
   }
 }
   color: #cbd6ce;
