@@ -255,6 +255,15 @@ footer {
   color: #cbd6ce;
   font-size: 0.9rem;
 }
+/* Glavna slika na pojedinačnoj stranici psa - čuva prirodne proporcije */
+.card > img {
+  align-self: flex-start;
+  width: auto !important;
+  height: auto !important;
+  max-width: 100%;
+  max-height: 420px;
+  object-fit: contain;
+}
   color: #cbd6ce;
   font-size: 0.9rem;
 }
