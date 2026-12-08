@@ -305,6 +305,76 @@ footer {
   flex: 1;
   min-width: 0;
 }
+/* Široke kartice za sekciju Legla (preko cele širine stranice) */
+.litter-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.litter-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+  display: flex;
+  align-items: stretch;
+  width: 100%;
+}
+
+.litter-photo {
+  flex: 0 0 42%;
+  max-width: 460px;
+  background-color: #eef1ee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px;
+}
+
+.litter-photo img {
+  width: 100% !important;
+  height: auto !important;
+  max-height: 340px !important;
+  object-fit: contain !important;
+  border-radius: 8px;
+  display: block;
+}
+
+.litter-info {
+  flex: 1;
+  padding: 24px 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.litter-info h3 {
+  font-size: 1.35rem;
+  color: #1e3326;
+  margin-bottom: 10px;
+}
+
+.litter-info p {
+  margin-bottom: 8px;
+  color: #3a423b;
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  .litter-card {
+    flex-direction: column;
+  }
+
+  .litter-photo {
+    flex: none;
+    max-width: 100%;
+  }
+
+  .litter-info {
+    padding: 20px;
+  }
+}
 
 @media (max-width: 768px) {
   .dog-profile {
