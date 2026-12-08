@@ -9,6 +9,9 @@ body {
   background-color: #f4f5f2;
   color: #1f241f;
   line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 /* Zaglavlje i navigacija */
@@ -62,10 +65,13 @@ nav a.active {
 }
 
 /* Glavni kontejner */
+/* Glavni kontejner */
 main {
   max-width: 1100px;
+  width: 100%;
   margin: 30px auto;
   padding: 0 20px;
+  flex: 1;
 }
 
 /* Hero sekcija na početnoj */
